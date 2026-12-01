@@ -15,9 +15,6 @@ public class Program {
         rectangle.width = sc.nextDouble();
         rectangle.height = sc.nextDouble();
 
-        rectangle.area();
-        rectangle.perimeter();
-        rectangle.diagonal();
 
         System.out.printf("AREA: %.2f%n ", rectangle.area());
         System.out.printf("PERIMETER: %.2f%n ", rectangle.perimeter());

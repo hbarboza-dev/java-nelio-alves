@@ -20,5 +20,8 @@ Exercícios
   sua área, perímetro e diagonal.
 - [Program.java](exercicio03/entities/application/Program.java)
 - [Rectangle](exercicio03/entities/application/Rectangle.java)
+- [Exercicio04](exercicio04): Crie um programa em Orientação a Objetos que gerencie os dados de um funcionário (nome, salário bruto e imposto).
+- [Program.java](exercicio04/entities/application/Program.java)
+- [Employee](exercicio04/entities/application/Employee.java)
 ## Dúvidas
 - Perguntas que ficaram em aberto
