@@ -23,5 +23,10 @@ Exercícios
 - [Exercicio04](exercicio04): Crie um programa em Orientação a Objetos que gerencie os dados de um funcionário (nome, salário bruto e imposto).
 - [Program.java](exercicio04/entities/application/Program.java)
 - [Employee](exercicio04/entities/application/Employee.java)
+- [Exercicio05](exercicio05):Fazer um programa para ler o nome de um aluno e as três notas que ele obteve nos três trimestres do ano
+  (primeiro trimestre vale 30 e o segundo e terceiro valem 35 cada). Ao final, mostrar qual a nota final do aluno no
+  ano.
+- [Program.java](exercicio05/entities/application/Program.java)
+- [Student](exercicio05/entities/application/Student.java)
 ## Dúvidas
 - Perguntas que ficaram em aberto
