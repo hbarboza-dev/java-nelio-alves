@@ -26,8 +26,11 @@ Exercícios
   ano.
 - [Program.java](exercicio05/application/Program.java)
 - [Student.java](exercicio05/entities/Student.java)
-- [Exercício 06](exercicio06/): controle de combustível de um carro.
+- [Exercício06](exercicio06/): controle de combustível de um carro.
 - [Program.java](exercicio06/application/Program.java)
 - [Car.java](exercicio06/entities/Car.java)
-## Dúvidas
-- Perguntas que ficaram em aberto
+- [Exercicio07](exercicio07):Faça um programa para ler a cotação do dólar, e depois um valor em dólares a ser comprado por
+  uma pessoa em reais. Informar quantos reais a pessoa vai pagar pelos dólares, considerando ainda
+  que a pessoa terá que pagar 6% de IOF sobre o valor em dólar.
+- [Program.java](exercicio07/application/Program.java)
+- [CurrencyConverter](exercicio07/util/CurrencyConverter.java)
