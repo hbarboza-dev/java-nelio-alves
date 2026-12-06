@@ -1,6 +1,7 @@
-package secao05.exercicio05.entities.application;
+package secao05.exercicio05.application;
 
-import java.sql.SQLOutput;
+import secao05.exercicio05.entities.Student;
+
 import java.util.Locale;
 import java.util.Scanner;
 

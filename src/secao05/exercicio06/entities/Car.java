@@ -1,4 +1,4 @@
-package secao05.exercicio06.entities.application;
+package secao05.exercicio06.entities;
 
 public class Car {
     public String model;
@@ -19,7 +19,7 @@ public class Car {
     }
 
     public String toString() {
-        return model + (", %.2f" + kmPerLiter + " km/l, ") + (fuelInTank + " L in tank, range: %.2f" + range() + " km");
+        return model + ", " + String.format("%.2f", kmPerLiter)  + " km/l, " + String.format("%.2f", fuelInTank) + " L in tank, range: " + String.format("%.2f", range()) + " km";
 
     }
 

@@ -1,8 +1,8 @@
-package secao05.exercicio03.entities.application;
+package secao05.exercicio03.entities;
 
 public class Rectangle {
-    double width;
-    double height;
+    public double width;
+    public double height;
 
     public double area() {
         return width * height;

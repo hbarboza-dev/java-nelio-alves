@@ -1,4 +1,6 @@
-package secao05.exercicio03.entities.application;
+package secao05.exercicio03.application;
+
+import secao05.exercicio03.entities.Rectangle;
 
 import java.util.Locale;
 import java.util.Scanner;

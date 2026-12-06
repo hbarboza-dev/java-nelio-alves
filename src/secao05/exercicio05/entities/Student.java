@@ -1,10 +1,10 @@
-package secao05.exercicio05.entities.application;
+package secao05.exercicio05.entities;
 
 public class Student {
-    String name;
-    double grade1;
-    double grade2;
-    double grade3;
+    public String name;
+    public double grade1;
+    public double grade2;
+    public double grade3;
 
     public double gradeFinal() {
         return grade1 + grade2 + grade3;

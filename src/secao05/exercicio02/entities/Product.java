@@ -1,9 +1,9 @@
-package secao05.exercicio02.entities.application;
+package secao05.exercicio02.entities;
 
 public class Product {
-    String name;
-    double price;
-    int quantity;
+    public String name;
+    public double price;
+    public int quantity;
 
     public double totalValuenInStock() {
         return price * quantity;

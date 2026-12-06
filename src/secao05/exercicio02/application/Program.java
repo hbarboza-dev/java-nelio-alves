@@ -1,4 +1,6 @@
-package secao05.exercicio02.entities.application;
+package secao05.exercicio02.application;
+
+import secao05.exercicio02.entities.Product;
 
 import java.util.Locale;
 import java.util.Scanner;

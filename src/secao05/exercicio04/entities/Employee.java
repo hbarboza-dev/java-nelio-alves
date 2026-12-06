@@ -1,9 +1,9 @@
-package secao05.exercicio04.entities.application;
+package secao05.exercicio04.entities;
 
 public class Employee {
-    String name;
-    double grossSalary;
-    double tax;
+    public String name;
+    public double grossSalary;
+    public double tax;
 
     public double netSalary() {
         return grossSalary - tax;
