@@ -8,9 +8,13 @@
 ## Conceitos-chave
 Explicações curtas com trechos de código:
 ```java
-int x = 10;
-System.out.println(x);
+public Product(String name, double price, int quantity) {
+    this.name = name;
+    this.price = price;
+    this.quantity = quantity;
 ```
+Sintaxe de um construtor, veja como funciona:
+[exemplo01](exemplo01/application/Program.java)
 ## Exercícios
 (veja os dois formatos abaixo)
 ## Dúvidas
