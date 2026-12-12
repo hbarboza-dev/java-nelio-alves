@@ -1,6 +1,6 @@
-package secao06.exemplo01.application;
+package secao06.exemplo.application;
 
-import secao06.exemplo01.entities.Product;
+import secao06.exemplo.entities.Product;
 
 import java.util.Locale;
 import java.util.Scanner;

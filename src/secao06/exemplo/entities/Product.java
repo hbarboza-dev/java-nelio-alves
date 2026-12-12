@@ -1,4 +1,4 @@
-package secao06.exemplo01.entities;
+package secao06.exemplo.entities;
 
 public class Product {
     private String name;

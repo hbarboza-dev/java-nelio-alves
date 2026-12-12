@@ -14,7 +14,7 @@ public Product(String name, double price, int quantity) {
     this.quantity = quantity;
 ```
 Sintaxe de um construtor, veja como funciona:
-[exemplo01](exemplo01/application/Program.java)
+[exemplo01](exemplo/application/Program.java)
 ## Exercícios
 (veja os dois formatos abaixo)
 ## Dúvidas
